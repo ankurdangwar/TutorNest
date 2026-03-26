@@ -15,4 +15,4 @@ TutorNest is a web application designed to provide seamless tutoring services, c
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/Krishna2102/TutorNest.git
+   git clone      https://github.com/ankurdangwar/TutorNest
